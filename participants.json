@@ -1257,7 +1257,7 @@
   "walk_order_2": [],
   "season": "2026",
   "noindex": false,
-  "card_image": "artworks-web/maisha-gilyard-artwork.jpg",
+  "card_image": "artworks-web/maisha-gilyard-artwork-full.jpg",
   "card_alt": "portraits-web/maisha-gilyard-portrait.jpg",
   "card_position": "",
   "card_alt_position": "",
@@ -2327,6 +2327,36 @@
   "second_card": null,
   "card_video": "",
   "portrait": "portraits-web/olivia-camron-portrait-close.jpg",
+  "connected": []
+ },
+ {
+  "name": "Sanchel Brown",
+  "slug": "sanchel-brown",
+  "url": "participants/sanchel-brown.html",
+  "first_name": "Sanchel",
+  "last_name": "Brown",
+  "city": "Somone",
+  "state_or_country": "Thiès Region, Senegal",
+  "title": "The Offering",
+  "venues": [],
+  "walk_order": 518,
+  "walk_order_2": [],
+  "season": "",
+  "noindex": false,
+  "card_image": "artworks-web/sanchel-brown-mosaic.jpg",
+  "card_alt": "portraits-web/sanchel-brown-portrait.jpg",
+  "card_position": "",
+  "card_alt_position": "",
+  "card_text": "",
+  "text_on_mosaic_image": true,
+  "favourite_prince_song": [
+   "The Beautiful Ones",
+   "Heaven",
+   "Anotherloverholenyohead"
+  ],
+  "second_card": null,
+  "card_video": "",
+  "portrait": "portraits-web/sanchel-brown-portrait.jpg",
   "connected": []
  }
 ]
